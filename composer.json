@@ -1,0 +1,14 @@
+{
+  "name": "rajat/hello-php",
+  "description": "Learning CI/CD with a simple PHP project",
+  "autoload": {
+    "files": ["src/hello.php"]
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^10"
+  },
+  "scripts": {
+    "lint": "find . -type f -name \"*.php\" -print0 | xargs -0 -n1 php -l",
+    "test": "phpunit --colors=always"
+  }
+}
